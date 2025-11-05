@@ -1,13 +1,13 @@
-# Binaries
-termigpt
-termigpt.exe
-/dist
-/build
-
-# OS
+# Sensitive files
+.env
 .DS_Store
-Thumbs.db
 
-# Go stuff
+# Build files
+dist/
 bin/
-pkg/
+*.exe
+
+# System and editor junk
+*.log
+.vscode/
+.idea/
