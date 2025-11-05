@@ -1,0 +1,13 @@
+# Binaries
+termigpt
+termigpt.exe
+/dist
+/build
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Go stuff
+bin/
+pkg/
